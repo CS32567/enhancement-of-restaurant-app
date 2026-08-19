@@ -1,0 +1,33 @@
+.tabs-container {
+  display: flex;
+  overflow-x: auto;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid #d7dfe9;
+  background-color: #ffffff;
+}
+
+.tabs-container::-webkit-scrollbar {
+  display: none;
+}
+
+.tab-list-item {
+  list-style-type: none;
+}
+
+.tab-item {
+  background: transparent;
+  border: none;
+  padding: 18px 28px;
+  cursor: pointer;
+  white-space: nowrap;
+  color: #585555;
+  font-size: 18px;
+}
+
+.active-tab {
+  color: #d6215a;
+  border-bottom: 3px solid #d6215a;
+  font-weight: bold;
+}

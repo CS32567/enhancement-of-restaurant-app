@@ -1,0 +1,94 @@
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 28px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #d7dfe9;
+}
+
+.restaurant-name {
+  margin: 0;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.orders-container {
+  display: flex;
+  align-items: center;
+}
+
+.orders-text {
+  margin-right: 10px;
+  color: #585555;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.cart-container {
+  position: relative;
+}
+
+.cart-icon {
+  font-size: 34px;
+  color: #585555;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  width: 20px;
+  height: 20px;
+  background: tomato;
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and (max-width: 768px) {
+  .orders-text {
+    display: none;
+  }
+
+  .restaurant-name {
+    font-size: 22px;
+  }
+}
+
+.restaurant-link {
+  text-decoration: none;
+  color: #1f2933;
+}
+
+.cart-link {
+  text-decoration: none;
+}
+
+.cart-container {
+  position: relative;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.logout-button {
+  border: none;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 5px;
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+  .logout-button {
+    margin-left: 10px;
+    padding: 7px 10px;
+  }
+}

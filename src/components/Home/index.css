@@ -1,0 +1,20 @@
+.dish-list-container {
+  margin: 0;
+  padding: 20px;
+  list-style-type: none;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.failure-view {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}

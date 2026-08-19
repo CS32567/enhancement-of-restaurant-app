@@ -1,0 +1,178 @@
+.dish-item {
+  list-style-type: none;
+  border: 1px solid #d7dfe9;
+  border-radius: 8px;
+  margin: 15px;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-color: #ffffff;
+}
+
+.dish-details {
+  flex: 1;
+  margin-right: 20px;
+}
+
+.dish-name-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.dish-type {
+  width: 20px;
+  height: 20px;
+  border: 1px solid green;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+}
+
+.dish-type-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dish-name {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.dish-price {
+  margin: 8px 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.dish-description {
+  margin: 10px 0;
+  color: #7e858e;
+  line-height: 1.5;
+}
+
+.counter-container {
+  width: 120px;
+  height: 40px;
+  background-color: green;
+  border-radius: 25px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.counter-btn {
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.count {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.customization {
+  color: blue;
+  font-size: 15px;
+  margin-top: 12px;
+}
+
+.not-available {
+  color: red;
+  font-size: 18px;
+  margin-top: 12px;
+}
+
+.dish-right-section {
+  width: 220px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.calories {
+  color: orange;
+  font-size: 22px;
+  font-weight: bold;
+  margin-right: 20px;
+}
+
+.dish-image {
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+@media screen and (max-width: 768px) {
+  .dish-item {
+    flex-direction: row;
+  }
+
+  .dish-right-section {
+    width: 140px;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .calories {
+    margin-bottom: 15px;
+    margin-right: 0;
+    font-size: 18px;
+  }
+
+  .dish-image {
+    width: 100px;
+    height: 100px;
+  }
+
+  .dish-name {
+    font-size: 18px;
+  }
+
+  .dish-price {
+    font-size: 16px;
+  }
+
+  .dish-description {
+    font-size: 14px;
+  }
+}
+
+.counter-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.add-to-cart-button {
+  margin-top: 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-to-cart-button {
+  margin-top: 12px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}

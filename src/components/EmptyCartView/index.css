@@ -1,0 +1,23 @@
+.empty-cart-container {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.empty-cart-image {
+  width: 250px;
+  max-width: 80%;
+}
+
+.empty-cart-heading {
+  color: #1e293b;
+  font-size: 28px;
+}
+
+.empty-cart-description {
+  color: #64748b;
+  font-size: 16px;
+}
